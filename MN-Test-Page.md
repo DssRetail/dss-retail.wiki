@@ -1,2 +1,0 @@
-Image copy-pasting test
-
